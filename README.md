@@ -29,8 +29,8 @@ GitHub Actions workflow: `.github/workflows/ghcr-publish.yml`
 
 Behavior:
 
-- Pull requests to `main`: build only (no push)
-- Pushes to `main`: build and push image to GHCR
+- Pull requests to `master`: build only (no push)
+- Pushes to `master`: build and push image to GHCR
 - Tags matching `v*`: build and push versioned tags to GHCR
 - Manual trigger via `workflow_dispatch`
 
